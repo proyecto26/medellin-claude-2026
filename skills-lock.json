@@ -1,0 +1,35 @@
+{
+  "version": 1,
+  "skills": {
+    "deep-research": {
+      "source": "proyecto26/sherlock-ai-plugin",
+      "sourceType": "github",
+      "skillPath": "skills/deep-research/SKILL.md",
+      "computedHash": "81588883b24560bd7d3878010d59772810f92bcfa7bb12941689d3a9c2d30797"
+    },
+    "genimg-gemini-web": {
+      "source": "proyecto26/sherlock-ai-plugin",
+      "sourceType": "github",
+      "skillPath": "skills/genimg-gemini-web/SKILL.md",
+      "computedHash": "0ec9e9b06b095ab050b02bbc2bdfe45b9913cf35c703cdd61707c5e0d5de0c13"
+    },
+    "notebooklm": {
+      "source": "proyecto26/notebooklm-ai-plugin",
+      "sourceType": "github",
+      "skillPath": "skills/notebooklm/SKILL.md",
+      "computedHash": "078108b02a17524a42381ca87f6e307e228aed2574494343903dbd3f8a6f3b49"
+    },
+    "paper-comic": {
+      "source": "proyecto26/sherlock-ai-plugin",
+      "sourceType": "github",
+      "skillPath": "skills/paper-comic/SKILL.md",
+      "computedHash": "0bb40ae3ba5ef89adaf912ada5da67d4e4d4a68731b499aa350b685263c33ac3"
+    },
+    "visual-architect": {
+      "source": "proyecto26/sherlock-ai-plugin",
+      "sourceType": "github",
+      "skillPath": "skills/visual-architect/SKILL.md",
+      "computedHash": "c9c726d5a4aad5e8d7b682421613c0569cdecdc0938719f8dc354bcedf71b6ad"
+    }
+  }
+}
