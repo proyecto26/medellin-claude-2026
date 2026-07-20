@@ -24,7 +24,7 @@
 - `Regulatory-Compliance-and-Controls.md` — Domain 5
 - `Stakeholder-Communication-and-Lifecycle.md` — Domain 6
 - `Developer-Productivity-Overview.md` — Domain 7
-- `study-guide-CCAR-P.md` — full original archived guide
+- `Official_Anthropic_CCAR-P_Study_Guide.pdf` — full original guide
 
 **In `../_Certified_General_Core/` (shared across certs):**
 - `Agent-and-Workflow-Patterns.md` — Domain 1 (basics)

@@ -27,7 +27,7 @@
 - `Prompt-Placement-and-Output-Validation.md` — Domain 6
 - `Prompt-Injection-and-Technical-Security.md` — Domain 7
 - `MCP-Server-Authoring-and-Tool-Tradeoffs.md` — Domain 8
-- `study-guide-CCDV-F.md` — full original archived guide
+- `Official_Anthropic_CCDV-F_Study__Guide.pdf` — full original guide
 
 **In `../_Certified_General_Core/` (shared across certs):**
 - `Agent-and-Workflow-Patterns.md` — Domain 1 (basics)

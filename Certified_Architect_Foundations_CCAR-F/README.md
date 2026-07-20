@@ -20,7 +20,7 @@
 - `Claude-Code-CI-and-Advanced-Config.md` — Domain 3
 - `Structured-Output-and-Batch-API.md` — Domain 4
 - `Context-Reliability-and-Escalation-Design.md` — Domain 5
-- `study-guide-CCAR-F.md` — full original archived guide
+- `Official_Anthropic_CCAR-F_Study_Guide.pdf` — full original guide
 
 **In `../_Certified_General_Core/` (shared across certs):**
 - `Agent-and-Workflow-Patterns.md` — Domain 1 (basics)

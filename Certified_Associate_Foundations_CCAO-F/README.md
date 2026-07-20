@@ -22,7 +22,7 @@
 - `Workflow-Integration-and-Solution-Design.md` — Domain 4
 - `Projects-and-Knowledge-Management.md` — Domain 5
 - `Troubleshooting-and-Optimization.md` — Domain 7
-- `study-guide-CCAO-F.md` — full original archived guide
+- `Official_Anthropic_CCAO-F_Study_Guide.pdf` — full original guide
 
 **In `../_Certified_General_Core/` (shared across certs):**
 - `Prompting-Fundamentals.md` — Domain 1
