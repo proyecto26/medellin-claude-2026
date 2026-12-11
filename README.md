@@ -7,7 +7,7 @@ Personal study repo for Anthropic's Claude certification exams (Associate, Archi
 In each Cert-specific folder, there is the official Anthropic PDF study guide and related study materials (archived original markdown guide + a `README.md` with domain weights and a file index).
 
 ### `_Certified_General_Core/`
-Topic files with content **shared across certification exams** (model selection, prompting fundamentals, context window management, output reliability/hallucinations, governance & responsible AI, Claude Code basics, tools/MCP basics, agent & workflow patterns). Check here first before looking in a specific cert folder — if a topic isn't in the cert folder, it's here.
+Topic files with content **shared across certification exams** (Claude 101 and AI Fluency notes in `CLAUDE_101.md` and `AI_FLUENCY.md` with their PDFs, model selection, prompting fundamentals, context window management, output reliability/hallucinations, governance & responsible AI, Claude Code basics, tools/MCP basics, agent & workflow patterns). Check here first before looking in a specific cert folder — if a topic isn't in the cert folder, it's here.
 
 ### `Certified_Architect_Foundations_CCAR-F/`
 Agentic orchestration & sessions, tool/MCP design (advanced), Claude Code CI & advanced config, structured output & Batch API, context reliability & escalation design.
@@ -25,8 +25,36 @@ Agent construction & frameworks, API mechanics & application design, configurati
 ### `docs/`
 Currently empty — reserved for future documentation.
 
+### `Claude_Academy/`
+The [Claude Academy](https://academy.claude.com) courses (formerly on anthropic.skilljar.com) of the Claude FDE certification path and of the Claude Certified Developer – Professional prep path, one folder per course and one Markdown file per lesson, in page order: the lesson text, the full spoken transcript of every video (no intros/outros), the page images, Mermaid versions of the diagrams shown in the videos, and the "this video has changed since" update notes. Interactive widgets and self-playing films are written out state by state. Quizzes and certificate pages are not included.
+
+| Course | Lessons |
+|---|---|
+| [Claude 101](Claude_Academy/claude-101/README.md) | 13 |
+| [AI Fluency: Framework and foundations](Claude_Academy/ai-fluency-framework-foundations/README.md) | 14 |
+| [AI capabilities and limitations](Claude_Academy/ai-capabilities-and-limitations/README.md) | 13 |
+| [AI Fluency for builders](Claude_Academy/ai-fluency-for-builders/README.md) | 9 |
+| [AI Fluency for nonprofits](Claude_Academy/ai-fluency-for-nonprofits/README.md) | 9 |
+| [Claude Platform 101](Claude_Academy/claude-platform-101/README.md) | 13 |
+| [Introduction to Model Context Protocol](Claude_Academy/introduction-to-model-context-protocol/README.md) | 10 |
+| [Claude Code 101](Claude_Academy/claude-code-101/README.md) | 12 |
+| [Claude Code in action](Claude_Academy/claude-code-in-action/README.md) | 9 |
+| [Introduction to agent skills](Claude_Academy/introduction-to-agent-skills/README.md) | 6 |
+| [Introduction to subagents](Claude_Academy/introduction-to-subagents/README.md) | 4 |
+| [Tool use with the Messages API](Claude_Academy/tool-use-with-the-messages-api/README.md) | 9 |
+| [Introduction to Claude Cowork](Claude_Academy/introduction-to-claude-cowork/README.md) | 14 |
+| [Introduction to Claude Tag](Claude_Academy/introduction-to-claude-tag/README.md) | 11 |
+| [Building effective human-agent teams (beta)](Claude_Academy/building-effective-human-agent-teams/README.md) | 5 |
+| [The AI-native SDLC playbook](Claude_Academy/ai-native-sdlc-playbook/README.md) | 14 |
+| [Deploying Claude Enterprise with confidence](Claude_Academy/deploying-claude-enterprise-with-confidence/README.md) | 14 |
+| [Tutorials and use cases used by the Professional paths](Claude_Academy/professional-path-tutorials/README.md) | 7 |
+
+[`Claude_Academy/_paths/`](Claude_Academy/_paths/README.md) holds the two Professional prep path pages from the Partner Academy ([Developer – Professional](Claude_Academy/_paths/claude-certified-developer-professional.md), [Architect – Professional](Claude_Academy/_paths/claude-certified-architect-professional.md)): each path lesson linked to its saved file, and the Developer path's resources by exam domain. The five Architect – Professional modules are partner-only; they are saved from a signed-in Partner Academy session as `Claude_Academy/architect-professional-01…05-*/` (one file per menu section, graded quizzes left out).
+
+The earlier single-file notes (`_Certified_General_Core/CLAUDE_101.md`, `_Certified_General_Core/AI_FLUENCY.md`, `extra_materials/DATA_ANALYSIS.md`) are kept as they were; their content is carried into the matching course folders.
+
 ### `extra_materials/`
-Everything **not** tied to a specific certification exam: general Claude 101 / AI Fluency notes (`CLAUDE_101.md`, `AI_FLUENCY.md`, `DATA_ANALYSIS.md`, `EVALs.md`, `PROMPTs.md`, `SKILLs.md`, `QUESTIONS.md`), hands-on `exercises/` for the 4D Framework, the `comic-claude-cert-onboarding/` manga-style onboarding comic project, workshop slides (`SLIDES_PROMPT.md`, `Workshop-Claude.html`), supplementary PDFs, third-party Skills (`.agents/`, `.claude/`, `skills-lock.json`).
+Everything **not** tied to a specific certification exam: general notes (`DATA_ANALYSIS.md`, `EVALs.md`, `PROMPTs.md`, `SKILLs.md`, `QUESTIONS.md`), hands-on `exercises/` for the 4D Framework, the `comic-claude-cert-onboarding/` manga-style onboarding comic project, workshop slides (`SLIDES_PROMPT.md`, `Workshop-Claude.html`), supplementary PDFs, third-party Skills (`.agents/`, `.claude/`, `skills-lock.json`).
 
 ## External Practice Resources
 
